@@ -1,0 +1,15 @@
+#ifndef __KEY_DESC_H
+#define __KEY_DESC_H
+
+#include <stdint.h>
+#include<stdbool.h>
+#include "stm32f4xx.h"
+
+struct key_desc
+{
+    GPIO_TypeDef * port;
+    uint16_t pin;
+};
+
+
+#endif /*__KEY_DESC_H*/

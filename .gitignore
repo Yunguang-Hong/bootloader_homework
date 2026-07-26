@@ -1,0 +1,30 @@
+/.editorconfig
+/.vscode/c_cpp_properties.json
+/.vscode/settings.json
+# Keil / MDK 编译输出
+Objects/
+Listings/
+
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.dep
+*.crf
+
+# Keil 用户本地配置
+*.uvoptx
+*.uvguix.*
+*.scvd
+
+# 临时文件
+*.tmp
+*.bak
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
